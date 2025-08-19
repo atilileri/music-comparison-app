@@ -1,0 +1,21 @@
+{
+  "short_name": "MusicCompare",
+  "name": "Spotify & YouTube Music Compare",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#1DB954",
+  "description": "Compare your Spotify and YouTube Music playlists side-by-side to find common and unique tracks."
+}
